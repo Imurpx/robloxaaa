@@ -1,0 +1,140 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+}
+img{
+    max-width: 100%;
+}
+body{
+
+    background: rgba(22, 40, 49, 1)center/cover no-repeat;
+}
+
+.container{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+header{
+    display: flex;
+    gap: 80px;
+}
+.header-nav{
+    display: flex;
+    padding: 40px;
+    align-items: center;
+    gap: 180px;
+}
+
+
+.header-item{
+    display: flex;
+    color: rgba(255, 255, 255, 1);font-size: 14px;
+    font-weight: 400;
+    line-height: 135%;
+    text-align: left;
+}
+.header-menu{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.header-button{
+    width: 155px;
+    height: 36px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 15px 9px 15px;
+    border-radius: 5px;
+    background:rgba(1, 138, 190, 1);
+    color: white;
+}
+/*header-end*/
+.main-img{
+    display: flex;
+    width: 1440px;
+}
+.main-title{
+    color:  rgba(255, 255, 255, 1);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 140%;
+    text-align: center;
+}
+.main-box1{
+    display: flex;
+    justify-content: center;
+    margin-top: 172px;
+    gap: 22px;
+}
+.block{
+    display: block;
+    margin-top: 100px;
+}
+.box1{
+    display: flex;
+    position: relative;
+    width: 100%;
+
+}
+.index1{
+    color: rgba(255, 255, 255, 1);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 140%;
+    text-align: left;
+    display: block;
+    position: absolute;
+    bottom: 10px;
+    left: 50px;
+    margin-bottom: 40px ;
+    color: white;
+    padding: 5px 10px;
+}
+.box2{
+    width: 400px;
+    height: 250px;
+    background-image: url("img/first first.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    right: -40px;
+}
+.index2{
+    color: rgba(255, 255, 255, 1);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 140%;
+    text-align: left;
+    margin-top: 194px;
+    margin-right: 80px;
+}
+.box3{
+    width: 400px;
+    height: 250px;
+    background-image: url("img/first first.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    align-items: center;
+    display:block;
+    position: relative;
+    gap: 20px;
+
+}
+.index3 {
+    color: rgba(255, 255, 255, 1);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 140%;
+    text-align: left;
+}
