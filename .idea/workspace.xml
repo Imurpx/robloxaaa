@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="da08c808-e229-4ff3-93a2-465373758746" name="Default Changelist" comment="" />
+    <list default="true" id="da08c808-e229-4ff3-93a2-465373758746" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/31less.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/okean-f.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/Group 1.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/Rectangle 6.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/Rectangle 7.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/first first.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/first-screen.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/unsplash_TnOyyEtrKd0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/style.css" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -15,7 +27,11 @@
       </list>
     </option>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
   <component name="ProjectId" id="3ANwIsf58494qFmABO1YSpQGlA3" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showExcludedFiles" value="true" />
@@ -24,6 +40,7 @@
   <component name="PropertiesComponent">
     <property name="DefaultHtmlFileTemplate" value="HTML File" />
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="list.type.of.created.stylesheet" value="CSS" />
     <property name="node.js.detected.package.eslint" value="true" />
@@ -47,6 +64,17 @@
       <workItem from="1772523620944" duration="9943000" />
       <workItem from="1772551762442" duration="4125000" />
       <workItem from="1772618707025" duration="521000" />
+      <workItem from="1772624671050" duration="1179000" />
+      <workItem from="1772632211470" duration="823000" />
+      <workItem from="1772636160634" duration="5783000" />
+      <workItem from="1772699169440" duration="5176000" />
+      <workItem from="1772708095793" duration="1302000" />
+      <workItem from="1772790853991" duration="73000" />
+      <workItem from="1772791006784" duration="6718000" />
+      <workItem from="1772873690834" duration="38000" />
+      <workItem from="1772873765921" duration="7475000" />
+      <workItem from="1772959175869" duration="6660000" />
+      <workItem from="1773050605947" duration="859000" />
     </task>
     <servers />
   </component>
@@ -54,9 +82,17 @@
     <option name="version" value="1" />
   </component>
   <component name="WindowStateProjectService">
-    <state x="425" y="209" key="run.anything.popup" timestamp="1772554067712">
+    <state width="498" height="446" key="SwitcherDM" timestamp="1772883731365">
       <screen x="0" y="0" width="1536" height="912" />
     </state>
-    <state x="425" y="209" key="run.anything.popup/0.0.1536.912@0.0.1536.912" timestamp="1772554067712" />
+    <state width="498" height="446" key="SwitcherDM/0.0.1536.912@0.0.1536.912" timestamp="1772883731365" />
+    <state x="425" y="209" key="run.anything.popup" timestamp="1772965075207">
+      <screen x="0" y="0" width="1536" height="912" />
+    </state>
+    <state x="425" y="209" key="run.anything.popup/0.0.1536.912@0.0.1536.912" timestamp="1772965075207" />
+    <state x="431" y="193" width="672" height="678" key="search.everywhere.popup" timestamp="1772639889745">
+      <screen x="0" y="0" width="1536" height="912" />
+    </state>
+    <state x="431" y="193" width="672" height="678" key="search.everywhere.popup/0.0.1536.912@0.0.1536.912" timestamp="1772639889745" />
   </component>
 </project>
